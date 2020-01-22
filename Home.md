@@ -1,6 +1,6 @@
-Welcome to the Repo-13 wiki!
-## hello
-### welcome
+# Welcome to the Repo-13 wiki!
+## Hello Everyone
+### Welcome to Exploration
 [kle](https://www.kletech.ac.in/)
 
 
