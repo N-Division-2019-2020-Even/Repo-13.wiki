@@ -23,3 +23,4 @@
 PROBLEM DEFINITION:
 
 Design a Drawing Bot Machine which can draw some simple art shapes, accurately, which is portable and user friendly in nature. Machine must weigh around 2Kg, and have volume of 2 Cubic ft , complete a drawing in 10minutes, work continuously for 2 hours, and built in the budget of Rs.3000.Machine should be able to draw on different substrates, use markers of different sizes, also write simple letters and alert the user once the drawing is completed.
+
