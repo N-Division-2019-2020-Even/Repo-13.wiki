@@ -24,3 +24,52 @@
 |10|1 -SPDT slide switch |www.digikey.com/product-detail/en/EG1218/EG1903-ND/101726|
 |11|1- USB micro cable |http://amzn.com/B00OC6WR22|
 
+
+6.OBSERVATION: Observe in local market,online market,and various labs of the college and in and around your locality to find outr elevant hints and ideas which can be help ful for your project.List out atleast 5 such observations,for each observation give a brief description with images. Local market place includes: 
+• Exploration Lab 
+• Tweak labs 
+• Elek zone:
+ • Electronics 
+Online market place includes:
+ • Amazon 
+• Flipkart
+7.BUDGET :-
+Calculate cost estimation for the existing solution.
+
+
+
+
+Application Of Drawing Bot:-
+1. It creates high-quality art
+The most important feature of this machine is the flat pen-based drawing machine that can create lovely calligraphy and even art. The quality of the drawing in this machine is really good. The designs are simple and clear thus giving an opportunity to the hacks to have a drawing platform. The additional feature in this machine is its ability to make a desktop cutter with a special feature the ‘cutting blade’ and also the laser etcher using a ‘laser diode’.
+2. It utilizes series of Inkscape extensions
+This feature provides the control mechanism. Therefore, the machine can be controlled using the Inkscape extensions. The Inkscape is usually open source and free together with its plugin system which creates new extensions for the machine easily. This has provided a platform for tinkerers to create programmatic art.
+3. It has a wide working area
+According to Glozine gadget news, the AxiDraw has a wide working area; 300x218mm. This area is wide enough to draw on an A4 or 8.5×11 inch standard piece of paper. Since it can write on a flat surface, then it acts as a simplified printer that writes on this paper surfaces. The machine can also write on a piece of papers less than the A4 sized paper, for example, the A5 envelopes.
+4. It is extremely versatile
+This machine has been designed to provide the variety of services. These services are provided to the specialized writing and drawing needs. This machine carries out any task that can be handled by a handheld pen in many capacities. Moreover, its ability to use computer base to produce writings that resemble handmade has made it be the best in the world; the writings can’t be differentiated from the real pen characters. It is therefore used to address an envelope or sign one’s name. These writing are usually made categorically with the near skill of an artist.
+5. The compatible nature of the pen holder
+The pen holder in this machine provides a wide variety of pens. This also includes the sharpie fine together with ultra-fine point markers. However, pens such as the fountain pens, rollerball, small-bodied whiteboard markers are also held by this machine. This machine proves to be the best when it holds these pens at a certain angle the way human beings do. The fountain pen, for example, is usually held at an angle of 45 degrees to the paper. Other writing materials like the chalks, charcoal, brushes and pencils are also held by this machine by extension.
+6. Writes calligraphy letters which attract people
+Since it is a machine that never gets tired while it writes, its written characters are consistently written. This great feature makes the machine suitable to write formal letters which need to be handwritten. It is also used to sign diplomas and other certificates. The machineability to produce calligraphy writings makes it suitable to decorate lunch bags. It is used to generate computer-based artwork which is ever attractive to people’s eyes.
+7. It’s convenient to use
+This machine can be conveniently used in an organization due to its provisions of either drawing or writing personal information. In this regard, people who are using this machine have a variety of choices that they can choose from. The provision for drawing helps to produce high-quality images while the provision for writing provides very attractive written letters.
+
+Reference Link:-
+ 
+https://youtu.be/SLtb2R89Vgw
+
+https://youtu.be/SLtb2R89Vgw
+
+https://youtu.be/qanuOqAqHyo
+
+https://youtu.be/atkGcfnsK3A
+
+https://youtu.be/6hrATsd6Cos
+
+https://youtu.be/jMcblAB_fe0
+
+https://www.instructables.com/id/Arduino-Drawing-Robot/
+
+https://www.instructables.com/id/Homework-Writing-Machine/
+
