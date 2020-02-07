@@ -13,7 +13,7 @@ The team is expected to present a successful project on the given need statement
 So this report contains the literature survey conducted by our team.
 Why Drawing Bot? Because it has few advantages that made me choose it. It is cheap to construct as it needs less bearings and other materials, simple, clean and elegant. Though Drawing-Bot demands a better construction than Core-XY based system still as the application was for drawing a 1 mm precision was fine. 
 
-![](https://images.app.goo.gl/vDVncJjayenttTXH9)
+![](https://github.com/N-Division-2019-2020-Even/Repo-13/blob/master/exp.png)
 
 1.What kind of information sources are to be searched?
 So,the team decided to search for all relevant information.We visited sites like
