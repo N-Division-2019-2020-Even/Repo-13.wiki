@@ -34,20 +34,17 @@ Have you gone through any DIY projects?
 
   It is a type of drawing bot which is usually used to draw circular and small sized drawings.
 
-2)  
-![](https://github.com/N-Division-2019-2020-Even/Repo-13/blob/master/2.png)
-It is a type of bot which is used to draw on a circular paper.
+2)  ![](https://github.com/N-Division-2019-2020-Even/Repo-13/blob/master/2.png)
+
+  It is a type of bot which is used to draw on a circular paper.
 
 3) ![](https://github.com/N-Division-2019-2020-Even/Repo-13/blob/master/3.png)
+  
 It is a nano drawing bot which is used to draw on a small piece of paper.
 
-4)https://circuitdigest.com
-
-5)https://nevonprojects.com
-
-6)https://www.hackster.io
-
-7)https://hackaday.io
+4) ![](https://github.com/N-Division-2019-2020-Even/Repo-13/blob/master/4.png)
+ 
+ This bot can draw on a bigger sheet and can move and adjust all around the sheet.
 
 
 |Sl.no|Components or parts used|Links|
