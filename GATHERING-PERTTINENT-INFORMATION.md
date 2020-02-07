@@ -34,7 +34,9 @@ Have you gone through any DIY projects?
 
   It is a type of drawing bot which is usually used to draw circular and small sized drawings.
 
-2)https://www.instructables.com
+2)  
+![](https://github.com/N-Division-2019-2020-Even/Repo-13/blob/master/2.png)
+It is a type of bot which is used to draw on a circular paper.
 
 3)https://create.arduino.cc
 
