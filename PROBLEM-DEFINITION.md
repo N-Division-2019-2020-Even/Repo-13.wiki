@@ -23,5 +23,5 @@
 
 PROBLEM DEFINITION:
 
-Design a Drawing Bot which can write some simple alphabets, accurately, which is portable and user friendly in nature. Machine must weigh around 2Kg, and have volume of 2 Cubic ft,work continuously for 2 hours,and built in the budget of Rs.3000,and draw on A4 size sheets.Machine should be able to write on different substrates,use markers of different sizes,adjust size of letters,also adjust the speed of writing and alert the user once the given writing is completed.
+Design a Drawing Bot which can write some simple alphabets, accurately, which is portable and user friendly in nature. Machine must weigh around 2Kg, and have volume of 2 Cubic ft,work continuously for 2 hours,and built in the budget of Rs.3000 in around 3 months,and draw on A4 size sheets.Machine should be able to write on different substrates,use markers of different sizes,adjust size of letters,also adjust the speed of writing and alert the user once the given writing is completed.
 
