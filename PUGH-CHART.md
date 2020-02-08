@@ -1,6 +1,6 @@
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|
 |--------------|--------------|---------------|-------------|------------------|
-|EASE OF USE|9|-||DATUM|+|
+|EASE OF USE|9|-|DATUM|+|
 |PORTABILITY|7|-|DATUM|0|
 |COST|5|-|DATUM|+|
 |USE OF STANDARD PARTS|4|+|DATUM|+|
