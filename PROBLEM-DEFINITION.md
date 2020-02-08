@@ -15,7 +15,7 @@
 |13|For how many hours can it work continuously?|1 hour|Constraint|
 |14|Will it alert the user once the writing is completed?|YES|Function|
 |15|Can we change the speed of writing?|YES|Function|
-|16|Can it write on sheets of all size|NO,Only on A4|Constraint|
+|16|Can it write on sheets of all size?|NO,Only on A4|Constraint|
 
 
 
