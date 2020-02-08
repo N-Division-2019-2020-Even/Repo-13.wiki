@@ -12,7 +12,7 @@
 |10|Will the writings be accurate?|YES|Objective|
 |11|What should be the weight of machine?|Around 2 kg|Constraint|
 |12|Is it user friendly?|YES|Objective|
-|13|For how many hours can it work continuously?|1 hour|Constraint|
+|13|For how many hours can it work continuously?|2 hours|Constraint|
 |14|Will it alert the user once the writing is completed?|YES|Function|
 |15|Can we change the speed of writing?|YES|Function|
 |16|Can it write on sheets of all size?|NO,Only on A4|Constraint|
@@ -23,5 +23,5 @@
 
 PROBLEM DEFINITION:
 
-Design a Drawing Bot which can write some simple alphabets, accurately, which is portable and user friendly in nature. Machine must weigh around 2Kg, and have volume of 2 Cubic ft,work continuously for 1 hour,and built in the budget of Rs.3000,and draw on A4 size sheets.Machine should be able to write on different substrates,use markers of different sizes,also adjust the speed of writing and alert the user once the given writing is completed.
+Design a Drawing Bot which can write some simple alphabets, accurately, which is portable and user friendly in nature. Machine must weigh around 2Kg, and have volume of 2 Cubic ft,work continuously for 2 hours,and built in the budget of Rs.3000,and draw on A4 size sheets.Machine should be able to write on different substrates,use markers of different sizes,also adjust the speed of writing and alert the user once the given writing is completed.
 
