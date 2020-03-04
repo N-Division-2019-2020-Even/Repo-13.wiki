@@ -4,7 +4,7 @@ Sl.No|Part name|Material with which the part is made up of|Specifications of the
 |2|Fibre holder|Fiber|d=2cm |1| Bending and smoothing|
 |3|Stepper motor|Plastic and iron|28byj48,5v|2| |
 |4|Paper clamps| | |2| |
-|5|Micro servo motor|Plastic and iron|Sg96|1| |
+|5|Micro servo motor|Plastic and iron|Sg90|1| |
 |6|Electric wires|copper| l=15cm| | |
 |7|Micro controller|Arduino mega| |1| |	
 |8|Sensor(buzzer)| | |1| 
