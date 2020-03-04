@@ -11,7 +11,7 @@ Sl.No|Part name|Material with which the part is made up of|Specifications of the
 |9|Rectangular frame|Wood| l=12cm,b=5cm|1|Cutting and smoothing|
 |10|Nuts and Screws|Iron| | | |		
 |11|Adapter| |12volts,2A| |1| |
-|12|IR sensor| | |1| |
+|12|Paper clamps| | |2| |
 |13|Arduino Mega| |Mega 2560+USB cable|1| |
 |14|Bread board| |440 pts|1| |
-|15|Acrylic Sheet| | |5| |
+
