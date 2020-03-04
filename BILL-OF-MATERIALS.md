@@ -1,14 +1,14 @@
 Sl.No|Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-----|---------|-----|-----|----|-----|
-|1| Arms|Fiber| |4|Cutting|
-|2|Fibre holder|Fiber| |1| Bending and smoothing|
+|1| Arms|Fiber| l=10cm,b=1.5cm|4|Cutting|
+|2|Fibre holder|Fiber|d=2cm |1| Bending and smoothing|
 |3|Stepper motor|Plastic and iron|28byj48,5v|2| |
 |4|DC geared motor|Plastic and iron|60 or 30 rpm|2| |
 |5|Micro servo motor|Plastic and iron|Sg96|1| |
-|6|Electric wires|copper| | | |
+|6|Electric wires|copper| l=15cm| | |
 |7|Micro controller|Arduino mega| |1| |	
 |8|Sensor(buzzer)| | |1| 
-|9|Rectangular frame|Fiber| |1| |
+|9|Rectangular frame|Fiber| l=12cm,b=5cm|1| |
 |10|Nuts and Screws|Iron| | | |		
 |11|Adapter| |12volts,2A| |1| |
 |12|IR sensor| | |1| |
