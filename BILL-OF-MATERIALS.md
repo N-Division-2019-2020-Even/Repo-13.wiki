@@ -14,4 +14,5 @@ Sl.No|Part name|Material with which the part is made up of|Specifications of the
 |12|Paper clamps| | |2| |
 |13|Arduino Mega| |Mega 2560+USB cable|1| |
 |14|Bread board| |440 pts|1| |
+|15|Linear motor| | |1| |
 
