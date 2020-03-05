@@ -2,17 +2,13 @@
 ### Number of stepper motors used : 2
 Torque produced by each motor : 5.6 kg-cm             
 
-Steps/Revolution = 200
-
-Number of steps/revolution : 4
-
-Speed =200/4= 50 - 60 rpm
+Speed =15 rpm
 
 ### Number of servo motors used : 1
 
 Torque produced by motor : 1.6 kg-cm 
 
-Speed =15 rpm
+Speed =60 rpm
 
 
 ## BATTERY SIZING
