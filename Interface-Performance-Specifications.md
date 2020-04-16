@@ -38,7 +38,7 @@ Interface Performance Specifications.
 Interface Performance Specifications.
 |Indication Unit|Drawing Unit|Holding Unit|
 |------------|--------------|------------------|
-|Material Interface	|        -  |   Material :fibre holder.Holder is attached to the arms|
+|Material Interface	|   -  |   Material :fibre holder.Holder is attached to the arms|
 |Data Interface	|Receiving the input from the user|	        -|
 |Spatial Interaction|Specifications:-Degrees of freedom:2(Both for rotating the arms).|	Specification:Degrees of freedom:0|
 
