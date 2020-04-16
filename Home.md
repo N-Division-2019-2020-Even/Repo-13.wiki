@@ -2,9 +2,9 @@
 ## Team 13
 ### Drawing bot
 
-|sl.no|names|roll.no|
+|Sl.no|Names|Roll.no|
 |------|-------|-------|
-|1|mohit|1402|
-|2|spoorti|1443|
-|3|madhu|1453|
+|1|Mohit|1402|
+|2|Spoorti|1443|
+|3|Madhu|1453|
 |4|AMRUT|1454|
