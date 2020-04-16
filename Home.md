@@ -1,6 +1,6 @@
-# N div 
+# N Division
 ## Team 13
-### Drawing bot
+### Drawing Bot
 
 |Sl.no|Names|Roll.no|
 |------|-------|-------|
